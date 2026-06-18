@@ -1,4 +1,5 @@
-# 🧠 Multimodal RAG System
+# Knovera - Enterprise Knowledge Discivery
+## 🧠 Multimodal RAG System
 
 <div align="center">
 
